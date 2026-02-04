@@ -1,0 +1,10 @@
+{
+  "name": "webgen-fullstack-starter",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm -C apps/api start:dev & pnpm -C apps/web dev",
+    "api:dev": "pnpm -C apps/api start:dev",
+    "web:dev": "pnpm -C apps/web dev"
+  }
+}
